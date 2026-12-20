@@ -102,5 +102,10 @@ SageMaker Clarify measures pre-training and post-training bias metrics and compu
 
 ## Practice More
 
-- Free 20-question AIF-C01 sample (no account required): **[Start free AIF-C01 practice exam](https://passitstudy.com/en/demo/?cert=aws_aif_c01&tab=exam#demo)**
-- Full AIF-C01 syllabus and study pack (1,451 explained questions in EN/ES/PT): **[PassIT AIF-C01 page](https://passitstudy.com/en/certifications/aws_aif_c01/)**
+- Explained sample questions (no sign-up): **[Read AIF-C01 practice questions](https://passitstudy.com/en/certifications/aws_aif_c01/practice/)** ([ES](https://passitstudy.com/certifications/aws_aif_c01/practice/) | [PT-BR](https://passitstudy.com/pt-br/certifications/aws_aif_c01/practice/))
+- Free 20-question timed mock exam: **[Start free AIF-C01 practice exam](https://passitstudy.com/en/demo/aws_aif_c01/#demo)**
+- Full AIF-C01 blueprint and study pack (1,451 explained questions, flashcards, cheatsheet, and guide in EN/ES/PT, €2.99 one-time for this certification): **[PassIT AIF-C01 page](https://passitstudy.com/en/certifications/aws_aif_c01/)**
+
+## Related Free Study Guides
+
+[IAPP AIGP](https://github.com/jsaproject/iapp-aigp-study-guide) · [Microsoft AI-103](https://github.com/jsaproject/azure-ai-103-study-guide) · [AWS AIP-C01](https://github.com/jsaproject/aws-aip-c01-study-guide) · [Anthropic Claude Architect (CCAR-F)](https://github.com/jsaproject/anthropic-claude-architect-study-guide) · [Google Cloud Generative AI Leader](https://github.com/jsaproject/gcp-generative-ai-leader-study-guide) · [NVIDIA NCA-GENL](https://github.com/jsaproject/nvidia-nca-genl-study-guide) · [Zabbix 7.0 ZCP](https://github.com/jsaproject/zabbix-7-zcp-study-guide)
